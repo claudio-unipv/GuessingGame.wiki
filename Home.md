@@ -87,3 +87,6 @@ il metodo `lastRoundStatistics` definito nella superclasse `Player`.
 
 Si pubblichi la nuova strategia sul repository remoto come descritto in precedenza e se ne modifichi la descrizione sulla pagina wiki.
 
+Ciascuno studente può pubblicare un giocatore.  Chi lavora in coppia può scegliere se pubblicare un
+giocatore condiviso oppure due giocatori distinti.
+
