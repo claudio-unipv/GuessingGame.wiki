@@ -70,10 +70,12 @@ nel metodo `knownPlayers` della classe `PlayersRegistry`.
 
 Verificato il corretto funzionamento del progetto si dovrà procedere con la pubblicazione delle modifiche,
 il che avviene:
-1. eseguendo un "commit" delle modifiche introdotte;
-2. aggiornando la working copy del progetto tramite un "pull" dal repository
+
+1. aggiungendo le modifiche introdotte  (`Team->Add`);
+1. eseguendo il "commit" (`Team->Commit...`) indicando anche una descrizione delle modifiche;
+2. aggiornando la working copy del progetto tramite un "pull" dal repository (`Team->Remote->Pull from upstream`)
 3. risolvendo eventuali conflitti tra le modifiche di utenti diversi;
-4. eseguendo un "push" verso il repository remoto.
+4. eseguendo un "push" verso il repository remoto (`Team->Remote->Push to upstream`).
 
 ### 4. Documentazione del giocatore implementato
 
