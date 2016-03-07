@@ -1,4 +1,4 @@
-![Class Diagram](https://raw.githubusercontent.com/claudio-unipv/GuessingGame/master/docs/guessinggame.svg)
+![Class Diagram](https://raw.githubusercontent.com/claudio-unipv/GuessingGame/master/docs/guessinggame.png)
 
 * `GameManager` gestisce il gioco;
 * `PlayersRegistry` rappresenta l'elenco dei giocatori iscritti;
